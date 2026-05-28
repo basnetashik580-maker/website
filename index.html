@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bibek Bhat | Personal Website</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0a0a0a;
+      color: white;
+      line-height: 1.6;
+    }
+
+    header {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: linear-gradient(to bottom, #1a1a1a, #000000);
+      padding: 20px;
+    }
+
+    header h1 {
+      font-size: 70px;
+      margin-bottom: 15px;
+    }
+
+    header p {
+      font-size: 24px;
+      color: #bbbbbb;
+    }
+
+    .btns {
+      margin-top: 30px;
+    }
+
+    .btns a {
+      text-decoration: none;
+      color: white;
+      border: 1px solid white;
+      padding: 12px 25px;
+      margin: 10px;
+      border-radius: 30px;
+      transition: 0.3s;
+      display: inline-block;
+    }
+
+    .btns a:hover {
+      background: white;
+      color: black;
+    }
+
+    section {
+      padding: 80px 10%;
+    }
+
+    .about {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .about-text {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .about-box {
+      flex: 1;
+      min-width: 300px;
+      background: #161616;
+      padding: 30px;
+      border-radius: 20px;
+    }
+
+    .about h2,
+    .projects h2 {
+      font-size: 40px;
+      margin-bottom: 20px;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: #111111;
+      padding: 25px;
+      border-radius: 20px;
+      border: 1px solid #333;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    .quote {
+      text-align: center;
+      background: linear-gradient(to right, #1b1b1b, #000000);
+      font-size: 32px;
+      font-style: italic;
+      padding: 100px 10%;
+      color: #dddddd;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      border-top: 1px solid #222;
+      color: #888;
+    }
+
+    @media(max-width: 768px) {
+      header h1 {
+        font-size: 45px;
+      }
+
+      header p {
+        font-size: 18px;
+      }
+
+      .quote {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Bibek Bhat</h1>
+    <p>Explorer • Creator • Dream Builder from Nepal</p>
+
+    <div class="btns">
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <section class="about">
+    <div class="about-text">
+      <h2>About Me</h2>
+      <p>
+        Hi, I’m Bibek. I love technology, hiking, creativity,
+        business ideas, and making unique digital content.
+        This website represents my journey, experiences,
+        and future goals.
+      </p>
+    </div>
+
+    <div class="about-box">
+      <h3>Quick Info</h3>
+      <br>
+      <p>📍 Kathmandu, Nepal</p>
+      <p>🎥 Content & Creative Ideas</p>
+      <p>📈 Interested in Stock Market</p>
+      <p>🏔️ Loves Travel & Hiking</p>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <h2>Featured Projects</h2>
+
+    <div class="projects-grid">
+      <a href="https://youtube.com/@bibekbhat965" target="_blank" style="text-decoration:none; color:white;">
+      <div class="card">
+        <h3>Travel Vlogs</h3>
+        <p>Exploring hidden places around Nepal and sharing cinematic moments.</p>
+      </div>
+    </a>
+
+      <div class="card">
+        <h3>Creative Videos</h3>
+        <p>Motivational and trending social media content creation.</p>
+      </div>
+
+      <div class="card">
+        <h3>Business Ideas</h3>
+        <p>Digital branding, product ideas, and future startup concepts.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="quote">
+    “If you have strong willpower, no challenge can stop your journey.”
+  </div>
+
+  <footer id="contact">
+    <h3>Contact Me</h3>
+    <br>
+    <p>
+      Facebook Page:
+      <a href="https://www.facebook.com/share/1Bc6uBpXPa/?mibextid=wwXIfr" target="_blank" style="color:white;">
+        Visit My Facebook
+      </a>
+    </p>
+    <br>
+    <p>© 2026 Bibek Bhat — Personal Website</p>
+  </footer>
+
+</body>
+</html>
